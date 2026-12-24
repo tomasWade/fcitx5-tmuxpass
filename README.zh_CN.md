@@ -72,17 +72,16 @@ fcitx5 -r
 （fcitx5 5.1.23 实测），改完配置以重启为准：
 
 ```ini
+Action=SwitchIM
+WindowMs=400
+
 [PrefixKeys]
 0=Control+q
 # 可加多行，如 1=Control+b；裸键（Escape、F1 等无修饰键）自 v0.2.1 起支持
 
-Action=SwitchIM
-
 [Programs]
 0=foot
 # 可加多行，如 1=kitty、2=footclient；整节删除 = 全局生效
-
-WindowMs=400
 ```
 
 | 配置项 | 默认 | 说明 |
