@@ -95,18 +95,17 @@ triggers an addon config reload (verified on fcitx5 5.1.23), so always restart
 after editing.
 
 ```ini
+Action=SwitchIM
+WindowMs=400
+
 [PrefixKeys]
 0=Control+q
 # multiple prefix keys are supported, e.g. 1=Control+b; modifier-less keys
 # (Escape, F1, ...) accepted since v0.2.1
 
-Action=SwitchIM
-
 [Programs]
 0=foot
 # e.g. 1=kitty, 2=footclient; remove the section entirely = all programs
-
-WindowMs=400
 ```
 
 | Option | Default | Description |
